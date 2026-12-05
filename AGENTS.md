@@ -12,7 +12,7 @@ Read `README.md`, `docs/index.md`, and relevant topic files before making change
 - **Tutorials** are guided learning paths; **how-to guides** solve a particular task; **explanations** teach concepts; **reference pages** document commands and settings.
 - Prefer editing the relevant existing guide rather than creating a new file for every command or question.
 - Use Markdown, descriptive filenames, correctly resolved relative links, and appropriately redacted screenshots. Update `docs/index.md`, `README.md`, and `CHANGELOG.md` only when relevant to the change.
-- Avoid copying long generic theory already documented in `ctrlSRI/IT-Knowledge-Base`; cross-link public reusable knowledge when appropriate. Keep lab-specific steps and observed results here.
+- Link to publicly accessible, authoritative references for general concepts. Keep lab-specific steps and observed results here.
 - Explain abbreviations on first use, for example DNS (Domain Name System), DHCP (Dynamic Host Configuration Protocol), GPO (Group Policy Object), AD DS (Active Directory Domain Services), and NTFS (New Technology File System).
 
 ## Technical accuracy and reproducibility
@@ -41,8 +41,8 @@ When explicitly instructed to update this repository:
 2. Extract reusable procedures, diagnostic patterns, relevant commands and **observed** results; omit conversational filler, private information and unverified success claims.
 3. Read existing topic guides first. Extend the correct tutorial, how-to, explanation or reference document and update useful indexes/links.
 4. Check relative links, formatting, version/platform claims, command effects and accidental sensitive information. Explain any verification limitations.
-5. Create a descriptively named feature branch from the current **`master`** branch, unless the repository's default branch has changed.
-6. Commit and push **only when the user has requested repository edits or a pull request**. Open a Pull Request to the correct default branch, report changed files and review notes, and **never merge automatically**.
+5. For a requested pull request, create a descriptively named feature branch from the current default branch (`master` at the time of writing).
+6. A request to edit files authorizes the scoped edits. Commit or push only when explicitly authorized. An explicit request to open a pull request authorizes the branch, commits, and push required for that pull request, subject to any limits in the request. When requested, open the pull request against the current default branch and report changed files and review notes. The user decides whether to merge it.
 7. Do not force-push, rewrite tags, delete files, or make unrelated changes without separate explicit authorization.
 
 If repository access is unavailable, provide a proposed patch/Markdown instead of claiming the change was committed. No background or automatic cross-chat synchronization exists.
